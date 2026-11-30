@@ -52,7 +52,7 @@ p{margin:0}
 .photo img{width:100%;height:100%;object-fit:cover}
 
 /* Timeline */
-.timeline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:32px;position:relative}
+.timeline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:32px;position:relative}
 .timeline::before{content:"";position:absolute;left:0;right:0;top:9px;height:3px;background:var(--pop)}
 .timeline li{position:relative;padding-top:40px;display:flex;flex-direction:column;gap:8px}
 .timeline li::before{content:"";position:absolute;top:2px;left:0;width:17px;height:17px;border-radius:50%;background:var(--bg);border:3px solid var(--pop)}
@@ -345,4 +345,11 @@ p{margin:0}
   .nav-links{width:100%;justify-content:space-between;gap:8px;font-size:14px}
   .nav-links > a.hide-sm,.nav-links > a.hide-xs{display:inline}
   .nav-links .cta{min-height:36px;padding:0 14px}
+}
+
+/* Four-item timeline: stack vertically below desktop widths */
+@media (max-width:1100px){
+  .timeline{grid-template-columns:1fr;row-gap:32px}
+  .timeline::before{top:0;bottom:0;left:7px;right:auto;width:3px;height:auto}
+  .timeline li{padding-top:0;padding-left:40px}
 }

@@ -25,6 +25,7 @@
 .cv-links{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:14px;font-size:15px;font-weight:600}
 .cv-links a{text-decoration:none;border-bottom:1.5px solid var(--band-muted);padding-bottom:1px}
 .cv-dl{display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;background:var(--band-text);color:var(--band);font-weight:700;text-decoration:none;white-space:nowrap}
+.cv-printnote{display:none}
 .cv-hero .cv-strip-wrap{display:block;padding-top:0;padding-bottom:10px}
 .cv-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--band-rule)}
 .cv-strip div{padding:14px 24px 18px 0}
@@ -86,12 +87,25 @@
   .site-nav,.page-foot,.cv-dl{display:none}
   body{background:#fff}
   .cv-hero,.cv-strip,.cv-role::before,.cv-roles::before,.cv-role li::before,.cv-chips span{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  .cv-hero .wrap{padding:28px 32px 20px}
+  .cv-hero .wrap{padding:20px 32px 10px;gap:12px}
+  .cv-strip div{padding-top:8px;padding-bottom:10px}
+  .cv-tag{margin-top:6px}
+  .cv-links{margin-top:8px}
   .cv-hero h1{font-size:44px}
-  .cv-body{grid-template-columns:200px 1fr;gap:32px;padding:24px 0 0}
-  .cv-side{position:static}
+  .cv-body{grid-template-columns:200px 1fr;gap:32px;padding:14px 0 0}
+  .cv-side{position:static;order:0}
+  .cv-strip{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .cv-strip div:nth-child(3){padding-left:24px;border-left:1px solid var(--band-rule)}
+  .cv-strip div:nth-child(n+3){border-top:0}
+  .cv-printnote{display:flex;flex-direction:column;gap:4px;margin-top:auto;padding:14px 16px;border-radius:8px;background:var(--band);color:var(--band-text);-webkit-print-color-adjust:exact;print-color-adjust:exact;font-size:9.5pt;line-height:1.35}
+  .cv-printnote b{font-family:var(--display);font-size:11pt}
+  .cv-printnote span{color:var(--band-body)}
   .cv-summary{font-size:12pt;margin-bottom:20px}
-  .cv-role{padding-bottom:16px;break-inside:avoid}
+  .cv-role{padding-bottom:9px;break-inside:avoid}
+  .cv-role ul{gap:4px}
+  .cv-role h3{font-size:21px}
+  .cv-when{margin:3px 0 6px}
+  .cv-summary{margin-bottom:14px}
   .cv-role li{font-size:10pt}
 }
 </style>
@@ -117,7 +131,7 @@
   <div class="wrap">
     <div>
       <h1>Mariel <span>Montuori</span></h1>
-      <p class="cv-tag">Product leader across regulated, high-growth, and global-scale businesses</p>
+      <p class="cv-tag">Product and operations leader across regulated, high-growth, and global-scale businesses</p>
       <div class="cv-links">
         <a href="mailto:marielmontuori@gmail.com">marielmontuori@gmail.com</a>
         <a href="https://linkedin.com/in/marielmontuori">linkedin.com/in/marielmontuori</a>
@@ -131,7 +145,7 @@
     <div class="cv-strip">
       <div><b>96%</b><span>of 319 institutions completed attestation in year one</span></div>
       <div><b>$150M → $250M+</b><span>Topps.com DTC revenue</span></div>
-      <div><b>16,000+</b><span>manual transactions eliminated</span></div>
+      <div><b>30 people</b><span>across 3 teams coached to build custom AI skills</span></div>
       <div><b>1M+ / 50M</b><span>accounts / titles migrated, zero data loss</span></div>
     </div>
   </div>
@@ -141,7 +155,7 @@
   <aside class="cv-side">
     <section>
       <h2>Strengths</h2>
-      <div class="cv-chips"><span>AI-enabled strategy</span><span>Platform modernization</span><span>Regulatory compliance</span><span>Cross-functional influence</span><span>Vendor management</span><span>Human-centered execution</span></div>
+      <div class="cv-chips"><span>AI enablement</span><span>Regulatory compliance</span><span>0→1 program design</span><span>Team building</span><span>Cross-functional influence</span><span>Strategy &amp; operations</span></div>
     </section>
     <section>
       <h2>Tools I build with</h2>
@@ -152,10 +166,11 @@
       <p>MBA, University of Michigan, Ross School of Business<span>2015 – 2017</span></p>
       <p>BA, Tufts University<span>2004 – 2008</span></p>
     </section>
+    <section class="cv-printnote"><b>mariel.app/resume</b><span>Case studies, AI work, and writing live on the digital version.</span></section>
   </aside>
 
   <div class="cv-main">
-    <p class="cv-summary">Product leader with 12+ years of experience driving platform modernization, scaling $100M+ eCommerce businesses, and delivering customer-centric digital experiences across regulated and high-growth environments. Known for creating structure in ambiguity, aligning complex stakeholders within matrixed organizations, and translating compliance and operational requirements into scalable product systems.</p>
+    <p class="cv-summary">Product and operations leader with 12+ years of building teams and platforms from 0→1 and 1→2 in regulated, high-growth environments. Director of CAPS at the College Sports Commission, the system of record for athlete payments under the House settlement, and leader of CSC’s enterprise AI rollout for 30 people across 3 teams. Known for creating structure in ambiguity and owning work no one owns.</p>
     <h2>Experience</h2>
     <div class="cv-roles">
     <article class="cv-role cv-now">
@@ -164,10 +179,11 @@
         <div class="cv-when"><span>Director, CAPS Product &amp; Operations</span><span>Jan 2026 – Present</span></div>
       </header>
       <ul>
-        <li><strong>Brought nearly all 319 Division I institutions (96%) through the first year-end attestation</strong> by designing the close-out process from scratch, letting schools validate and correct revenue share, scholarship, and roster data before a five-step sign-off chain</li>
-        <li><strong>Kept 1,000+ school leaders and 100+ conference leaders on track for a hard compliance deadline</strong> by using Claude Cowork and the terminal to generate 354 personalized progress reports and automate delivery every two weeks</li>
-        <li><strong>Eliminated 16,000+ manual transactions and cut related support escalations from several hundred to under 60</strong> by shipping NCAA Transfer Portal automation for football and basketball, unblocking receiving schools from processing transfers</li>
-        <li><strong>Turned a 75-feature backlog into 23 prioritized items and a twice-monthly release cadence</strong> by building CAPS's planning and lifecycle infrastructure from scratch, using AI-assisted prioritization and 16+ stakeholder and user sessions to connect SMEs directly to the roadmap</li>
+        <li><strong>Led CSC’s enterprise AI rollout as a hands-on player-coach</strong>, onboarding 30 people across 3 teams to build custom AI skills and automations and moving teams from ad hoc prompting to reusable workflows</li>
+        <li><strong>Brought nearly all 319 Division I institutions (96%) through the first attestation</strong> by designing a net-new regulatory workflow with conference general counsels and athletic directors, built to repeat annually</li>
+        <li><strong>Kept 1,000+ school leaders and 100+ conference leaders on track for a hard compliance deadline</strong> with AI-powered dashboards and 354 personalized progress reports built with Claude, with no developer support</li>
+        <li><strong>Eliminated the outside PR agency retainer</strong> by redesigning the website on WordPress and bringing site management in-house</li>
+        <li><strong>Built product planning, roadmap, and lifecycle governance from the ground up</strong>: a strategic approach to feature prioritization, a regular release cadence replacing ad hoc launches, and a direct SME feedback loop through 16+ stakeholder sessions</li>
       </ul>
     </article>
     <article class="cv-role">
@@ -176,9 +192,9 @@
         <div class="cv-when"><span>Principal Product Manager</span><span>Apr 2023 – Oct 2025</span></div>
       </header>
       <ul>
-        <li><strong>Grew revenue from $150M to $250M+ in two years</strong> by building the first in-house product and engineering team for the Topps.com DTC business and leading product strategy, internal tools for scaling new licenses, and the end-to-end customer experience</li>
-        <li><strong>Improved site speed 30%+ and held uptime above 99%</strong> by leading a headless migration to Shopify and ContentStack that brought stack ownership in-house and let merchandising and customer service manage content, inventory, and site operations directly</li>
-        <li><strong>Grew product discovery ~15% and improved search conversion</strong> by leading an SEO-critical site re-architecture, re-indexing the SKU and category taxonomy, and launching intent-driven category pages</li>
+        <li><strong>Built the Topps.com DTC product and engineering function as the first product hire</strong> by bringing engineering in-house (helped hire an SDM and 5 FTE engineers) and partnering directly with the CEO and CTO on strategy and roadmap</li>
+        <li><strong>Supported revenue growth from $150M to $250M+</strong> by re-platforming to headless Shopify + ContentStack across 9 markets and shipping drop-based sales features, including a Dutch Auction</li>
+        <li><strong>Grew product discovery ~15% and improved search conversion</strong> by leading an SEO-critical site re-architecture and launching intent-driven category pages</li>
       </ul>
     </article>
     <article class="cv-role">
@@ -187,10 +203,9 @@
         <div class="cv-when"><span>Senior Product Manager</span><span>Sep 2017 – Mar 2023</span></div>
       </header>
       <ul>
-        <li><strong>Migrated 1M+ accounts and 50M titles from ComiXology to Kindle with zero data loss</strong> as GTM lead for the multi-year platform migration</li>
-        <li><strong>Generated $5M+ in new annual revenue and 20%+ YoY growth</strong> by creating a vendor-sponsored recommendation tool for Baby Registry that unlocked a scalable ad model for niche markets</li>
-        <li><strong>Lifted mobile conversion 10% and engagement 15%</strong> by redesigning Baby Registry's item-selection flow based on A/B testing and user insights</li>
-        <li><strong>Increased engagement and retention for 50K+ monthly active users</strong> by launching Kindle's panel-by-panel comics reader across iOS, Android, and web, leading 14 engineers and 2 UX designers</li>
+        <li><strong>Led the four-year migration of 1M+ accounts and 50M titles from ComiXology to Kindle with no data loss</strong>, owning the user-data workstream and a go-to-market plan whose real-time social response team cut the projected support-ticket surge by 40%</li>
+        <li><strong>Increased engagement and retention for 50K+ monthly active users</strong> by launching Kindle’s panel-by-panel comics reader across iOS, Android, and web, leading 14 engineers and 2 UX designers</li>
+        <li><strong>Generated $5M+ in new annual revenue (20%+ YoY)</strong> with a vendor-sponsored Baby Registry recommendation tool and ad model</li>
       </ul>
     </article>
     <article class="cv-role">
@@ -209,8 +224,8 @@
         <div class="cv-when"><span>Program Manager</span><span>Mar 2010 – Mar 2012</span></div>
       </header>
       <ul>
-        <li><strong>Doubled programming year over year</strong> across several committees</li>
-        <li><strong>Tripled the internship program</strong> by expanding recruitment and supervising 10+ interns annually</li>
+        <li><strong>Managed events and programming for 5 committees</strong></li>
+        <li><strong>Tripled the internship program, from 6 to 18 interns per year</strong> by broadening the pool to policy and law grad students and fellows and building a pipeline into permanent roles</li>
       </ul>
     </article>
     </div>
