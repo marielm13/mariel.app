@@ -25,7 +25,6 @@
 .cv-links{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:14px;font-size:15px;font-weight:600}
 .cv-links a{text-decoration:none;border-bottom:1.5px solid var(--band-muted);padding-bottom:1px}
 .cv-dl{display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;background:var(--band-text);color:var(--band);font-weight:700;text-decoration:none;white-space:nowrap}
-.cv-printnote{display:none}
 .cv-hero .cv-strip-wrap{display:block;padding-top:0;padding-bottom:10px}
 .cv-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--band-rule)}
 .cv-strip div{padding:14px 24px 18px 0}
@@ -97,16 +96,15 @@
   .cv-strip{grid-template-columns:repeat(4,minmax(0,1fr))}
   .cv-strip div:nth-child(3){padding-left:24px;border-left:1px solid var(--band-rule)}
   .cv-strip div:nth-child(n+3){border-top:0}
-  .cv-printnote{display:flex;flex-direction:column;gap:4px;margin-top:auto;padding:14px 16px;border-radius:8px;background:var(--band);color:var(--band-text);-webkit-print-color-adjust:exact;print-color-adjust:exact;font-size:9.5pt;line-height:1.35}
-  .cv-printnote b{font-family:var(--display);font-size:11pt}
-  .cv-printnote span{color:var(--band-body)}
   .cv-summary{font-size:12pt;margin-bottom:20px}
   .cv-role{padding-bottom:9px;break-inside:avoid}
   .cv-role ul{gap:4px}
   .cv-role h3{font-size:21px}
   .cv-when{margin:3px 0 6px}
   .cv-summary{margin-bottom:14px}
-  .cv-role li{font-size:10pt}
+  .cv-role li{font-size:10pt;max-width:none}
+  .cv-hero .cv-strip-wrap{display:none}
+  .cv-summary{max-width:none}
 }
 </style>
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
@@ -131,7 +129,7 @@
   <div class="wrap">
     <div>
       <h1>Mariel <span>Montuori</span></h1>
-      <p class="cv-tag">Product and operations leader across regulated, high-growth, and global-scale businesses</p>
+      <p class="cv-tag">Product &amp; Operations Leader | Strategy · AI Enablement · Compliance · Operations</p>
       <div class="cv-links">
         <a href="mailto:marielmontuori@gmail.com">marielmontuori@gmail.com</a>
         <a href="https://linkedin.com/in/marielmontuori">linkedin.com/in/marielmontuori</a>
@@ -139,7 +137,7 @@
         <span>Washington, DC</span>
       </div>
     </div>
-    <a class="cv-dl" href="/resume/Mariel_Montuori_Resume.pdf" download>Download PDF <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+    <a class="cv-dl" href="/resume/Mariel_Montuori_Resume.pdf" download>Download full resume PDF <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
   </div>
   <div class="wrap cv-strip-wrap">
     <div class="cv-strip">
@@ -159,14 +157,13 @@
     </section>
     <section>
       <h2>Tools I build with</h2>
-      <div class="cv-chips alt"><span>Claude</span><span>Claude Cowork</span><span>Python</span><span>Mailchimp API</span><span>Shopify</span><span>ContentStack</span></div>
+      <div class="cv-chips alt"><span>Claude</span><span>Python</span><span>Mailchimp API</span><span>Shopify</span><span>ContentStack</span><span>GitHub</span></div>
     </section>
     <section class="cv-edu">
       <h2>Education</h2>
       <p>MBA, University of Michigan, Ross School of Business<span>2015 – 2017</span></p>
       <p>BA, Tufts University<span>2004 – 2008</span></p>
     </section>
-    <section class="cv-printnote"><b>mariel.app/resume</b><span>Case studies, AI work, and writing live on the digital version.</span></section>
   </aside>
 
   <div class="cv-main">
@@ -175,26 +172,25 @@
     <div class="cv-roles">
     <article class="cv-role cv-now">
       <header>
-        <h3>College Sports Commission</h3>
+        <h3>College Sports Commission (CSC)</h3>
         <div class="cv-when"><span>Director, CAPS Product &amp; Operations</span><span>Jan 2026 – Present</span></div>
       </header>
       <ul>
-        <li><strong>Led CSC’s enterprise AI rollout as a hands-on player-coach</strong>, onboarding 30 people across 3 teams to build custom AI skills and automations and moving teams from ad hoc prompting to reusable workflows</li>
-        <li><strong>Brought nearly all 319 Division I institutions (96%) through the first attestation</strong> by designing a net-new regulatory workflow with conference general counsels and athletic directors, built to repeat annually</li>
-        <li><strong>Kept 1,000+ school leaders and 100+ conference leaders on track for a hard compliance deadline</strong> with AI-powered dashboards and 354 personalized progress reports built with Claude, with no developer support</li>
-        <li><strong>Eliminated the outside PR agency retainer</strong> by redesigning the website on WordPress and bringing site management in-house</li>
-        <li><strong>Built product planning, roadmap, and lifecycle governance from the ground up</strong>: a strategic approach to feature prioritization, a regular release cadence replacing ad hoc launches, and a direct SME feedback loop through 16+ stakeholder sessions</li>
+        <li>Led CSC’s enterprise AI rollout as a hands-on player-coach, onboarding 30 people across 3 teams to build custom AI skills and automations and shifting teams from ad hoc prompting to reusable workflows.</li>
+        <li>Designed and launched College Athlete Payment System (CAPS) attestation, a net-new regulatory workflow for 319 Division I institutions reporting on 6,000+ teams, built with conference general counsels and athletic directors to repeat annually; 96% of participating schools completed on time in the first cycle. Built AI-powered compliance dashboards and automated, personalized progress reports with Claude, biweekly to 1,000+ school recipients and 35 conferences, no developer support.</li>
+        <li>Led website redesign and migration to WordPress, rebuilding around key audiences (student-athletes and institutions), adding search, bringing site management in-house, and eliminating outside PR agency retainer.</li>
+        <li>Built product planning, roadmap, and lifecycle governance from the ground up: created a strategic approach to feature prioritization, established a regular release cadence (replacing ad hoc launches), and conducted 16+ initial stakeholder/user sessions to establish an ongoing, direct feedback loop between SMEs and the roadmap.</li>
       </ul>
     </article>
     <article class="cv-role">
       <header>
-        <h3>Fanatics Collectibles (Topps.com)</h3>
-        <div class="cv-when"><span>Principal Product Manager</span><span>Apr 2023 – Oct 2025</span></div>
+        <h3>Fanatics</h3>
+        <div class="cv-when"><span>Principal Product Manager, Fanatics Collectibles (Topps.com)</span><span>Apr 2023 – Oct 2025</span></div>
       </header>
       <ul>
-        <li><strong>Built the Topps.com DTC product and engineering function as the first product hire</strong> by bringing engineering in-house (helped hire an SDM and 5 FTE engineers) and partnering directly with the CEO and CTO on strategy and roadmap</li>
-        <li><strong>Supported revenue growth from $150M to $250M+</strong> by re-platforming to headless Shopify + ContentStack across 9 markets and shipping drop-based sales features, including a Dutch Auction</li>
-        <li><strong>Grew product discovery ~15% and improved search conversion</strong> by leading an SEO-critical site re-architecture and launching intent-driven category pages</li>
+        <li>Built the Topps.com DTC product and engineering function as the first product hire: drove the strategy to bring engineering in-house (helped hire an SDM and 5 FTE engineers, plus 2–5 contractors) and partnered directly with the CEO and CTO on a regular cadence to set short- and long-term strategy, roadmaps, and launches.</li>
+        <li>Led the re-platform from an underinvested legacy stack to headless Shopify + ContentStack across 9 markets, aligning technical and product needs across multiple teams; shipped new merchandising and sales features for trading card drop-based sales, including a Dutch Auction, that supported revenue growth from $150M → $250M+ (2025).</li>
+        <li>Enabled ~15% growth in product discovery and improved search conversion by leading an SEO-critical site re-architecture, including re-indexing SKU and category taxonomy, and launching intent-driven category pages.</li>
       </ul>
     </article>
     <article class="cv-role">
@@ -203,29 +199,29 @@
         <div class="cv-when"><span>Senior Product Manager</span><span>Sep 2017 – Mar 2023</span></div>
       </header>
       <ul>
-        <li><strong>Led the four-year migration of 1M+ accounts and 50M titles from ComiXology to Kindle with no data loss</strong>, owning the user-data workstream and a go-to-market plan whose real-time social response team cut the projected support-ticket surge by 40%</li>
-        <li><strong>Increased engagement and retention for 50K+ monthly active users</strong> by launching Kindle’s panel-by-panel comics reader across iOS, Android, and web, leading 14 engineers and 2 UX designers</li>
-        <li><strong>Generated $5M+ in new annual revenue (20%+ YoY)</strong> with a vendor-sponsored Baby Registry recommendation tool and ad model</li>
+        <li>Led the four-year migration of 1M+ accounts and 50M titles from ComiXology to the Kindle platform as project lead, coordinating engineering and product verticals across ComiXology and the partner Kindle org; owned the user-data workstream and authored the go-to-market plan, including a real-time social and Reddit response team with a live FAQ that cut the projected support-ticket surge by 40%, for a seamless cutover with no data loss.</li>
+        <li>Owned roadmap and delivery for the Kindle reading experience across iOS, Android, and web, launching a panel-by-panel immersive comics UI that boosted engagement and retention for 50K+ MAUs.</li>
+        <li>Generated $5M+ new annual revenue (20%+ YoY) with a vendor-sponsored Baby Registry recommendation tool and ad model.</li>
       </ul>
     </article>
     <article class="cv-role">
       <header>
         <h3>Freelance Consultant</h3>
-        <div class="cv-when"><span>Marketing &amp; eCommerce Operations Consultant</span><span>2012 – 2015</span></div>
+        <div class="cv-when"><span>Marketing &amp; E-commerce Operations Consultant</span><span>2012 – 2015</span></div>
       </header>
       <ul>
-        <li><strong>Delivered 40% YoY sales growth and scaled BaoBae.com from 12 to 50+ vendor partners</strong> as first hire, building brand, community, and marketing strategy from the ground up</li>
-        <li><strong>Expanded visibility for emerging e-commerce brands</strong> by producing 200+ person events and influencer campaigns</li>
+        <li>Scaled BaoBae.com from 12 → 50+ vendor partners and delivered 40% YoY sales growth as first hire, building brand, community engagement, and marketing strategy.</li>
+        <li>Expanded market visibility and brand equity by producing 200+ person events and influencer campaigns that positioned emerging brands in competitive e-commerce markets.</li>
       </ul>
     </article>
     <article class="cv-role">
       <header>
         <h3>American Chamber of Commerce in China</h3>
-        <div class="cv-when"><span>Program Manager</span><span>Mar 2010 – Mar 2012</span></div>
+        <div class="cv-when"><span>Program Manager, Beijing</span><span>2010 – 2012</span></div>
       </header>
       <ul>
-        <li><strong>Managed events and programming for 5 committees</strong></li>
-        <li><strong>Tripled the internship program, from 6 to 18 interns per year</strong> by broadening the pool to policy and law grad students and fellows and building a pipeline into permanent roles</li>
+        <li>Managed events and programming for 5 committees.</li>
+        <li>Owned the internship program, growing it from 6 to 18 interns per year and broadening the pool from summer college students to policy and law grad students, recent grads, and fellows; built a pipeline into permanent roles.</li>
       </ul>
     </article>
     </div>
